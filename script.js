@@ -129,3 +129,27 @@ stt.addEventListener("mouseenter", () => {
 stt.addEventListener("mouseleave", () => {
   stt.style.transform = "";
 });
+
+// ── "More Projects" collapsible ──
+const moreToggle = document.getElementById("moreToggle");
+const moreGrid = document.getElementById("moreGrid");
+
+if (moreToggle && moreGrid) {
+  moreToggle.addEventListener("click", () => {
+    const willOpen = moreGrid.hidden;
+    moreGrid.hidden = !willOpen;
+    moreToggle.classList.toggle("open", willOpen);
+    moreToggle.setAttribute("aria-expanded", String(willOpen));
+    moreToggle.querySelector("span").textContent = willOpen
+      ? "Show fewer projects"
+      : "View more projects";
+    if (willOpen) {
+      requestAnimationFrame(() => {
+        moreGrid.classList.add("open");
+        moreGrid.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      });
+    } else {
+      moreGrid.classList.remove("open");
+    }
+  });
+}

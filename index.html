@@ -295,6 +295,52 @@
       </article>
 
     </div>
+
+    <!-- MORE PROJECTS (secondary tier, collapsible) -->
+    <div class="more-projects" id="moreProjects">
+      <button class="more-toggle" id="moreToggle" aria-expanded="false" aria-controls="moreGrid">
+        <span>View more projects</span>
+        <span class="more-caret">↓</span>
+      </button>
+
+      <div class="more-grid" id="moreGrid" hidden>
+
+        <article class="mini-card">
+          <div class="mini-top">
+            <h3 class="mini-title">Razorpay AI Revenue Recovery Engine</h3>
+            <span class="mini-pill ai">AI Buildathon · Track 3</span>
+          </div>
+          <p class="mini-role">Solo project · Razorpay AI Buildathon</p>
+          <p class="mini-desc">AI decision engine that picks a recovery action for each failed payment — immediate retry, delayed retry, ask for another payment method, customer nudge, or give up — with a scheduler that executes retries and a React dashboard tracking revenue recovered against a do-nothing baseline.</p>
+          <p class="mini-sub">Switchable AI provider (Mock / Ollama / Claude) with automatic fallback, so it can run fully offline. <span class="mini-note">Simulated payments</span> — payment failures, retries and notifications are simulated, not live Razorpay calls.</p>
+          <div class="pcard-tech">
+            <span>Node.js</span><span>Express</span><span>React</span>
+            <span>SQLite</span><span>Claude API</span><span>Ollama</span>
+          </div>
+          <div class="pcard-links">
+            <a href="https://github.com/Manojkumar1710/razorpay-ai-revenue-recovery" target="_blank" rel="noopener" class="plink">GitHub →</a>
+          </div>
+        </article>
+
+        <article class="mini-card">
+          <div class="mini-top">
+            <h3 class="mini-title">CampusFind — Campus Lost &amp; Found Portal</h3>
+            <span class="mini-pill">Team · 3</span>
+          </div>
+          <p class="mini-role">Team project — 3 contributors</p>
+          <p class="mini-desc">Portal for reporting, searching and managing lost and found items: JWT login, search and filters by keyword, type, category and status, owner-only edit/delete/resolve, Cloudinary image uploads, camera capture for found reports, and Pending/Returned status tracking.</p>
+          <div class="pcard-tech">
+            <span>React</span><span>Vite</span><span>Node.js</span><span>Express</span>
+            <span>MongoDB (Mongoose)</span><span>JWT</span><span>Cloudinary</span>
+          </div>
+          <div class="pcard-links">
+            <a href="https://github.com/Manojkumar1710/Campus-Lost-Found-Portal" target="_blank" rel="noopener" class="plink">GitHub →</a>
+            <a href="https://campus-lost-found-portal-sigma.vercel.app/" target="_blank" rel="noopener" class="plink">Live →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
   </div>
 </section>
 
